@@ -12,7 +12,7 @@ Public examples that demonstrate founding-engineer skills for early-stage AI sta
 ## Contents
 
 - `orchestration_example/` — Multi-provider failover and retries demo
-- `document_pipeline/` — Simple ingestion → extraction → evaluation example (coming)
+- `document_pipeline/` — Simple ingestion → extraction → evaluation example
 
 ## Quick start
 
@@ -20,6 +20,7 @@ Public examples that demonstrate founding-engineer skills for early-stage AI sta
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python orchestration_example/main.py
+python document_pipeline/example.py
 ```
 
 ## Audience
