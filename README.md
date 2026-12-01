@@ -13,6 +13,7 @@ Public examples that demonstrate founding-engineer skills for early-stage AI sta
 
 - `orchestration_example/` — Multi-provider failover and retries demo
 - `document_pipeline/` — Simple ingestion → extraction → evaluation example
+- `ARCHITECTURE.md` — Design notes and 30/60/90 day framing
 
 ## Quick start
 
